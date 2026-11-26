@@ -1,0 +1,145 @@
+/*! Geral */
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+    color: black;
+}
+
+btn {
+    cursor: pointer;
+}
+
+/*! Header */
+
+header {
+    border: 1px solid blue;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    border: 1px solid red;
+    height: 80%;
+    margin-left: 20px;
+}
+
+nav {
+    border: 1px solid red;
+    width: 700px;
+    height: 65px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.opcoes {
+    border: 1px solid green;
+    border-radius: 50px;
+    width: 120px;
+    padding: 5px;
+    text-align: center;
+    transition: .4s;
+}
+
+.opcoes:hover {
+    background-color: red;
+}
+
+/*! Banner */
+
+.banner {
+    border: 1px solid pink;
+    height: calc(85vh - 4px);
+    background-image: linear-gradient(to bottom, rgb(0, 255, 0), green, rgb(0, 63, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.pbanner {
+    font-size: 50px;
+    color: white;
+    text-align: center;
+}
+
+/*! Main */
+
+.divmain {
+    border: 1px solid purple;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.divcartao {
+    border: 1px solid red;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+
+.iconeimg {
+    height: 125px;
+    margin: 20px 20px 10px 20px;
+    border: 1px solid purple;
+}
+
+.contcartao {
+    border: 1px solid blue;
+    margin: 0px 30px 30px 30px;
+    text-align: justify;
+    text-indent: 15px;
+}
+
+.divlg {
+    height: 253px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.plg {
+    font-size: 2em;
+    font-weight: 600;
+    padding: 0px 0px 30px 0px;
+}
+
+.btnlg {
+    background-color: blue;
+    height: 60px;
+    width: 220px;
+    margin-right: -3px;
+    border: none;
+    border-radius: 50px 0px 0px 50px;
+}
+
+.btncd {
+    background-color: green;
+    height: 60px;
+    width: 220px;
+    margin-left: -4px;
+    border: none;
+    border-radius: 0px 50px 50px 0px;
+}
+
+/*! Footer */
+
+footer {
+    border: 1px solid grey;
+    height: 200px;
+}
